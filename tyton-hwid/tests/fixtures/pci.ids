@@ -1,0 +1,32 @@
+#
+#	List of PCI ID's (test fixture, trimmed)
+#
+# Version: 2026.11.01
+# Date:    2026-11-01 03:15:01
+#
+
+10ec  Realtek Semiconductor Co., Ltd.
+	8168  RTL8111/8168/8211/8411 PCI Express Gigabit Ethernet Controller
+		1043 8677  PRIME B450M-A Motherboard
+	8125  RTL8125 2.5GbE Controller
+10ee  Xilinx Corporation
+	0666  Example FPGA device
+	7021  7-Series FPGA PCIe Core
+1043  ASUSTeK Computer Inc.
+8086  Intel Corporation
+	1533  I210 Gigabit Network Connection
+	a370  Cannon Lake PCH HECI Controller
+	a36d  Cannon Lake PCH USB 3.1 xHCI Host Controller
+
+# List of known device classes
+C 00  Unclassified device
+	00  Non-VGA unclassified device
+C 02  Network controller
+	00  Ethernet controller
+	80  Network controller
+C 04  Multimedia controller
+	03  Audio device
+		00  Generic
+C 0c  Serial bus controller
+	03  USB controller
+		30  XHCI

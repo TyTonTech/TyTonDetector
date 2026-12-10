@@ -1,0 +1,17 @@
+[package]
+name = "tyton_hwid"
+version = "0.1.0"
+edition = "2021"
+description = "PCI/USB hardware ID lookup and DMA-spoof verification for TyTon Detector"
+license = "MIT"
+
+[features]
+default = ["fetch"]
+# Download and cache pci.ids / usb.ids from their public mirrors.
+fetch = ["dep:ureq"]
+# Derive Serialize/Deserialize on public result types (for saving reports).
+serde = ["dep:serde"]
+
+[dependencies]
+ureq = { version = "2", optional = true }
+serde = { version = "1", features = ["derive"], optional = true }

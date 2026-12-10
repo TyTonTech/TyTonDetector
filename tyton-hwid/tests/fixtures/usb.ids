@@ -1,0 +1,13 @@
+# Version: 2026.10.20
+
+0403  Future Technology Devices International, Ltd
+	6001  FT232 Serial (UART) IC
+	601f  FT601 32-bit FIFO IC
+046d  Logitech, Inc.
+	c52b  Unifying Receiver
+		00  some interface line
+
+C 00  (Defined at Interface level)
+	01  sub
+AT 0409  English
+HID 00  Undefined
